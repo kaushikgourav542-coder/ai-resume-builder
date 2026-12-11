@@ -15,8 +15,8 @@ import {
 } from "lucide-react";
 
 import API from "../services/api";
-import "./ResumeBuilder.css";
-import "./ResumeAI.css";
+import "./resumebuilder.css";
+import "./resumeAI.css";
 
 const initialForm = {
   title: "My Professional Resume",
@@ -1449,4 +1449,4 @@ function ResumeBuilder() {
   );
 }
 
-export default ResumeBuilder;
+export default resumebuilder;
