@@ -4,8 +4,8 @@ import Login from "./pages/login";
 import Register from "./pages/register";
 import Dashboard from "./pages/dashboard";
 import ResumeBuilder from "./pages/resumebuilder";
-import ResumeView from "./pages/ResumeView";
-import PublicResume from "./pages/PublicResume";
+import ResumeView from "./pages/resumeview";
+import PublicResume from "./pages/publicResume";
 
 import "./App.css";
 
