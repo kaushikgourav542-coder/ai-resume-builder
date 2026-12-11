@@ -4,7 +4,7 @@ import { jsPDF } from "jspdf";
 import { ArrowLeft, Download, Edit3, Check, Copy, Sparkles } from "lucide-react";
 
 import API from "../services/api";
-import "./ResumeView.css";
+import "./resumeview.css";
 
 const TEMPLATE_OPTIONS = [
   { value: "ats-friendly", label: "ATS-Friendly", description: "Clean layout, easy for applicant tracking systems." },
@@ -1151,4 +1151,4 @@ ${coverLetterJobDescription.trim()}`;
   );
 }
 
-export default ResumeView;
+export default resumeview;

@@ -3,11 +3,11 @@ import { useParams } from "react-router-dom";
 import { Download, ExternalLink } from "lucide-react";
 import { jsPDF } from "jspdf";
 import API from "../services/api";
-import "./PublicResume.css";
+import "./publicResume.css";
 
 const text = (value) => value == null ? "" : String(value);
 
-export default function PublicResume() {
+export default function publicResume() {
   const { shareToken } = useParams();
   const [resume, setResume] = useState(null);
   const [loading, setLoading] = useState(true);
