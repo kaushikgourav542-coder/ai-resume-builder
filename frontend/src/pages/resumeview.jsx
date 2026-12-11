@@ -17,7 +17,7 @@ function safe(value) {
   return value === null || value === undefined ? "" : String(value);
 }
 
-function ResumeView() {
+  function ResumeView() {
   const { id } = useParams();
   const navigate = useNavigate();
 
@@ -1151,4 +1151,4 @@ ${coverLetterJobDescription.trim()}`;
   );
 }
 
-export default resumeview;
+export default ResumeView;
