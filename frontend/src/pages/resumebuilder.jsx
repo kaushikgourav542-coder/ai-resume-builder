@@ -16,7 +16,7 @@ import {
 
 import API from "../services/api";
 import "./resumebuilder.css";
-import "./resumeAI.css";
+import "./resumeAi.css";
 
 const initialForm = {
   title: "My Professional Resume",
