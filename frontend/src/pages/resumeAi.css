@@ -1,0 +1,128 @@
+/* AI Resume Improvement styles */
+.ai-field-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 9px;
+}
+
+.ai-field-heading label {
+  margin-bottom: 0;
+}
+
+.ai-improve-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 36px;
+  padding: 8px 13px;
+  border: 1px solid #c4b5fd;
+  border-radius: 9px;
+  background: #f5f3ff;
+  color: #6d28d9;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.ai-improve-button:hover:not(:disabled) {
+  background: #ede9fe;
+  transform: translateY(-1px);
+}
+
+.ai-improve-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.ai-suggestion-card {
+  width: 100%;
+  margin-top: 12px;
+  padding: 15px;
+  border: 1px solid #c4b5fd;
+  border-radius: 12px;
+  background: #faf8ff;
+  overflow-wrap: anywhere;
+}
+
+.ai-suggestion-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #6d28d9;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.ai-suggestion-text {
+  margin: 0;
+  color: #374151;
+  font-size: 14px;
+  line-height: 1.7;
+  white-space: pre-wrap;
+}
+
+.ai-status,
+.ai-error {
+  margin: 8px 0 0;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.ai-status {
+  color: #6d28d9;
+}
+
+.ai-error {
+  color: #b91c1c;
+}
+
+.ai-suggestion-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 14px;
+}
+
+.ai-suggestion-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 35px;
+  padding: 8px 13px;
+  border: 0;
+  border-radius: 8px;
+  background: #16a34a;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ai-suggestion-actions .ai-reject-button {
+  background: #e5e7eb;
+  color: #374151;
+}
+
+@media (max-width: 480px) {
+  .ai-field-heading {
+    align-items: flex-start;
+  }
+
+  .ai-improve-button {
+    width: 100%;
+  }
+
+  .ai-suggestion-card {
+    padding: 12px;
+  }
+
+  .ai-suggestion-actions button {
+    flex: 1 1 110px;
+  }
+}
