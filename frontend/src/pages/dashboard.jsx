@@ -108,7 +108,7 @@ function Dashboard() {
               YOUR WORKSPACE
             </span>
 
-            <h1>Welcome back, {user.name || "User"}!</h1>
+            <h1>Welcome back, Gaurav Kaushik!</h1>
 
             <p>Manage your resumes and build your career.</p>
           </div>
